@@ -1,0 +1,17 @@
+{
+  "name": "Nurse Cal - Clinical Dose Calculator",
+  "short_name": "Nurse Cal",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#eaf6fb",
+  "theme_color": "#0076a8",
+  "description": "PWA for clinical dose calculation, prescription scanning, and medication history.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
